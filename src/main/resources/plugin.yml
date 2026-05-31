@@ -1,0 +1,44 @@
+name: RPGServer
+version: ${project.version}
+main: com.rpgserver.RPGPlugin
+api-version: "26.1.2"
+description: 친구들과 즐기는 Minecraft RPG 서버 플러그인
+author: RPGServer Team
+
+commands:
+  class:
+    description: 직업 선택 및 정보 확인
+    usage: /직업 [선택|정보] [직업명]
+    aliases: [직업, 잡, cls, job]
+  stat:
+    description: 캐릭터 스탯 확인 및 투자
+    usage: /스탯 [올리기 <스탯>]
+    aliases: [스탯, 능력치, stats, st]
+  quest:
+    description: 퀘스트 목록 및 진행 확인
+    usage: /퀘스트 [목록|수락|완료] [ID]
+    aliases: [퀘스트, 의뢰, q]
+  party:
+    description: 파티 생성 및 관리
+    usage: /파티 [생성|초대|수락|거절|탈퇴|정보]
+    aliases: [파티, 그룹, pt]
+  skill:
+    description: 스킬 확인, 해금 및 강화
+    usage: /스킬 [배우기|강화|정보] [스킬명]
+    aliases: [스킬, 기술, sk]
+  menu:
+    description: RPG 메인 메뉴 GUI 열기
+    usage: /메뉴
+    aliases: [메뉴, 메인, m]
+  shop:
+    description: 무기 상점 열기
+    usage: /상점
+    aliases: [상점, 무기상점, 가게]
+
+permissions:
+  rpgserver.admin:
+    description: RPG 서버 관리자 권한
+    default: op
+  rpgserver.player:
+    description: 일반 플레이어 권한
+    default: true

@@ -1,0 +1,25 @@
+{
+  "name": "minecraft-rpg-server",
+  "version": "1.0.0",
+  "description": "친구들과 즐기는 Minecraft RPG 서버 관리 도구",
+  "main": "scripts/server-manager.js",
+  "scripts": {
+    "build": "mvn clean package -f pom.xml",
+    "start": "node scripts/server-manager.js start",
+    "stop": "node scripts/server-manager.js stop",
+    "setup": "node scripts/setup.js",
+    "test": "node scripts/health-check.js",
+    "plugins": "node scripts/download-plugins.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "node-schedule": "^2.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

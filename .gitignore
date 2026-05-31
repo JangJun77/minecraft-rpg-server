@@ -1,0 +1,16 @@
+server/cache/
+server/logs/
+server/world/
+server/world_nether/
+server/world_the_end/
+server/plugins/RPGServer-*.jar
+target/
+*.class
+*.log
+eula.txt
+server/banned-ips.json
+server/banned-players.json
+server/ops.json
+server/whitelist.json
+server/usercache.json
+server/session.lock

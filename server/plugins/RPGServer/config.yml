@@ -1,0 +1,32 @@
+# RPG 서버 기본 설정
+server:
+  name: "친구들의 RPG 서버"
+  max-players: 10
+
+# 경험치 배율 설정
+experience:
+  multiplier: 1.0          # 경험치 획득 배율
+  party-bonus: 0.1          # 파티 보너스 (멤버당 10% 추가)
+
+# 레벨 시스템 설정
+leveling:
+  max-level: 50
+  base-exp: 100             # 1레벨 필요 경험치
+  exp-growth: 1.5           # 레벨당 경험치 증가율
+  stat-points-per-level: 3  # 레벨업 시 스탯 포인트
+
+# 직업 변경 제한
+class:
+  change-level-limit: 5     # 이 레벨 이상이면 직업 변경 불가
+  allow-reclass: false      # 아이템으로 직업 변경 허용 여부
+
+# 스킬 설정
+skills:
+  mana-regen-interval: 30   # 마나 자연 회복 주기 (초)
+  mana-regen-amount: 5      # 회복 마나량
+
+# 파티 설정
+party:
+  max-size: 5
+  exp-share: true           # 파티원 경험치 공유 여부
+  share-radius: 50          # 경험치 공유 반경 (블록)
